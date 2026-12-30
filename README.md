@@ -87,3 +87,8 @@ Supabase provides the backend foundation for authentication, PostgreSQL data, st
 ## Recruiter review
 
 This project demonstrates marketplace modeling, role-aware UX, booking state, realtime communication, deployment configuration, and the discipline of removing environment-specific credentials before public publishing.
+
+
+## Interface direction
+
+The UI direction combines responsive product design with glassmorphism surfaces, layered gradients, soft depth, and purposeful motion. 3D-inspired cards, hover elevation, clear visual hierarchy, and state-aware color help users understand the product without overwhelming the workflow. Any motion should remain responsive, keyboard-friendly, readable on small screens, and respectful of reduced-motion preferences.
