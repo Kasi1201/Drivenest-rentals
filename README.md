@@ -73,3 +73,17 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+
+## Product architecture
+
+DriveNest is organized around two primary roles:
+
+- Customers discover vehicles, create bookings, manage profiles, and communicate.
+- Owners manage vehicles, review booking activity, and participate in marketplace operations.
+
+Supabase provides the backend foundation for authentication, PostgreSQL data, storage, and realtime messaging. The SQL schema documents the domain rather than hiding it inside UI code.
+
+## Recruiter review
+
+This project demonstrates marketplace modeling, role-aware UX, booking state, realtime communication, deployment configuration, and the discipline of removing environment-specific credentials before public publishing.
